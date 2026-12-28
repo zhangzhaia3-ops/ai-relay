@@ -1,0 +1,40 @@
+# Dependencies & build outputs
+node_modules
+.next
+.open-next
+.wrangler
+out
+dist
+dist-npm
+coverage
+
+# Git & editor metadata
+.git
+.gitignore
+.github
+.vscode
+.idea
+.DS_Store
+
+# Docs, CLI, tests & non-Docker configs (avoid busting Docker build cache)
+docs
+cli
+src/__tests__
+README.md
+README_CN.md
+CHANGELOG.md
+CLI_GUIDE.md
+AGENTS.md
+vitest.config.ts
+wrangler.toml
+open-next.config.ts
+
+# Local secrets & runtime state
+.env
+.env.*
+!.env.local.example
+data
+scratch
+*.log
+npm-debug.log*
+pnpm-debug.log*
